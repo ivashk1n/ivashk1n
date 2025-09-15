@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Yakov Ivashkin
 
-<!--
-**ivashk1n/ivashk1n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **C++ Developer**  
+💻 Learning C++, algorithms, and computer science
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📖 About Me
+- 🎓 Education: Moscow Aviation Institute, Faculty of Aircraft Radio Electronics  
+- 📡 Work experience as an engineer (diagnostics and repair of electronic equipment, collaboration with designers and programmers)  
+- 📚 Keep studying computer science, enjoy the [Branch Education](https://www.youtube.com/@BranchEducation) channel and articles on [Cyberleninka](https://cyberleninka.ru/)  
+- ⚡ Hobbies: cycling 🚴, gym 🏋️, swimming 🏊, and growing plants 🌱  
+
+---
+
+## 📫 Contacts
+- ✉️ Email: **yakov_ivashkin@mail.ru**  
+- 💬 Telegram: [@yakov_ivashkin](https://t.me/yakov_ivashkin)  
+
+---
+
+✨ Thanks for visiting my profile! Open to exciting projects, internships, and new challenges.
